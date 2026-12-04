@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "cpus": 8,
+    "workers": 4,
+    "ft_steps": 600,
+    "seeds_requested": 2000,
+    "seed_start": 0,
+    "budget_secs": 3300,
+    "n_jobs": 6000,
+    "resumed_rows": 0,
+    "wall_secs": 3305.32,
+    "stopped_early": true,
+    "n_completed": 5155,
+    "dataset": "mnist",
+    "fp32_acc": 0.9786,
+    "arch": [
+      784,
+      256,
+      128,
+      10
+    ],
+    "ft_lr": 0.003,
+    "ft_seed": 0
+  },
+  "settings": [
+    {
+      "setting": "0.53",
+      "block": 32,
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "searched": true,
+      "n": 1718,
+      "finetuned": {
+        "best": 0.9701,
+        "median": 0.9645,
+        "worst": 0.9527
+      },
+      "post": {
+        "best": 0.7602,
+        "median": 0.51575,
+        "worst": 0.2069
+      },
+      "published": {
+        "bits_per_weight": 0.52842,
+        "acc_post": 0.5573,
+        "acc_finetuned": 0.9603
+      }
+    },
+    {
+      "setting": "0.28",
+      "block": 64,
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "searched": true,
+      "n": 1719,
+      "finetuned": {
+        "best": 0.9469,
+        "median": 0.9356,
+        "worst": 0.9111
+      },
+      "post": {
+        "best": 0.4094,
+        "median": 0.2281,
+        "worst": 0.0931
+      },
+      "published": {
+        "bits_per_weight": 0.27884,
+        "acc_post": 0.1746,
+        "acc_finetuned": 0.9097
+      }
+    },
+    {
+      "setting": "0.09",
+      "block": 256,
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "searched": true,
+      "n": 1718,
+      "finetuned": {
+        "best": 0.8804,
+        "median": 0.8558,
+        "worst": 0.8124
+      },
+      "post": {
+        "best": 0.1977,
+        "median": 0.0997,
+        "worst": 0.0451
+      },
+      "published": {
+        "bits_per_weight": 0.09165,
+        "acc_post": 0.0889,
+        "acc_finetuned": 0.8481
+      }
+    }
+  ],
+  "winners": {
+    "0.53": {
+      "base_seed": 1587,
+      "acc_finetuned": 0.9701,
+      "acc_post": 0.4268,
+      "bits_per_weight": 0.52842
+    },
+    "0.28": {
+      "base_seed": 117,
+      "acc_finetuned": 0.9469,
+      "acc_post": 0.3387,
+      "bits_per_weight": 0.27884
+    },
+    "0.09": {
+      "base_seed": 407,
+      "acc_finetuned": 0.8804,
+      "acc_post": 0.0955,
+      "bits_per_weight": 0.09165
+    }
+  }
+}
